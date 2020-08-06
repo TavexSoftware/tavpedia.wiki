@@ -1,3 +1,3 @@
-(C) Copywrite Tavex Bots
+© Copywrite Tavex Bots
 <br />
 Created By theholykingmax & Kraken
